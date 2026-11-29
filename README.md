@@ -12,7 +12,7 @@ A real-time Python simulator that demonstrates how a single forehead EEG channel
 ## Quick Start
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/forehead-bci-simulator.git](https://github.com/YOUR_USERNAME/forehead-bci-simulator.git)
+git clone [https://github.com/ZiweiBobby/forehead-bci-simulator.git](https://github.com/ZiweiBobby/forehead-bci-simulator.git)
 cd forehead-bci-simulator
 pip install -r requirements.txt
 python bci_simulator.py
